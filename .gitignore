@@ -1,0 +1,6 @@
+.vscode
+arti
+
+tmux/.config/tmux/plugins
+sesh/.config/sesh/sesh.toml
+zsh/.config/zsh/.zcompdump
