@@ -17,7 +17,7 @@
         "pulseaudio",
         "bluetooth",
         "network",
-        "custom/vpn",
+        // "custom/vpn",
         "hyprland/language",
         "battery",
         "tray"
@@ -26,7 +26,6 @@
     "ext/workspaces": {
         "active-only": false,
         "on-click": "activate"
-        // "on-click": "hyprctl dispatch 'hl.dsp.focus({ workspace = \"id\" })'"
     },
     "hyprland/window": {},
     "clock": {
@@ -36,13 +35,13 @@
     "custom/launcher": {
         "format": " ",
         "tooltip": false,
-        "on-click": "wofi -show drun"
+        "on-click": "fuzzel"
     },
     "mpd": {
         "server": "/home/ngumbk/.local/share/mpd/socket",
         "format": "{stateIcon}({elapsedTime:%M:%S}/{totalTime:%M:%S}) ",
         "format-disconnected": "Disconnected ",
-        "format-stopped": "Stopped ",
+        "format-stopped": "",
         "tooltip-format": "Vol: {volume}%\nTrack: {artist} - {title}\nAlbum: {album}\nPos: (({songPosition}/{queueLength}))",
         "unknown-tag": "N/A",
         "interval": 5,

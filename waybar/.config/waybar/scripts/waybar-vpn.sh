@@ -1,7 +1,7 @@
 #!/bin/bash
 
-WG_IF="sg"
-WG_IF_ICON="🇸🇬"
+WG_IF="hk"
+WG_IF_ICON="🇭🇰" 
 
 # Add commands to sudoers file
 vpn_status_cmd() {
@@ -19,7 +19,6 @@ vpn_off_cmd() {
 icon_connected=" "
 icon_disconnected=" "
 icon_connecting="󱆣 "
-
 
 # human_bytes() {
 #     awk -v bytes="$1" '
