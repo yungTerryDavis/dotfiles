@@ -45,4 +45,3 @@ opt.showmode = false
 opt.completeopt = { "menu", "menuone", "noselect" }
 opt.wildmenu = true
 opt.wildmode = "longest:full,full"
-

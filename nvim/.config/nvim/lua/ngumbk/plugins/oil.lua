@@ -17,6 +17,7 @@ return {
       ["<C-h>"] = false,
       ["<C-l>"] = false,
     },
+    watch_for_changes = true,
   },
   -- Optional dependencies
   dependencies = { { "nvim-mini/mini.icons", opts = {} } },
