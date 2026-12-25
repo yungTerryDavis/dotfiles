@@ -5,11 +5,21 @@ SAVEHIST=10000
 
 # Completion
 autoload -Uz compinit
+zmodload -i zsh/complist
 compinit
 zstyle ':completion:*' menu select
+_comp_options+=(globdots)
 
-# Vim keys
+# Vi mode
 bindkey -v
+KEYTIMEOUT=1
+
+# Vim keys in tab comlete menu
+bindkey -M menuselect 'h' vi-backward-char
+bindkey -M menuselect 'j' vi-down-line-or-history
+bindkey -M menuselect 'k' vi-up-line-or-history
+bindkey -M menuselect 'l' vi-forward-char
+bindkey -M menuselect '^[' send-break
 
 # Aliases
 alias ls='ls --color=auto'
