@@ -16,6 +16,7 @@ vim.api.nvim_create_autocmd("FileType", {
     "sql",
 
     "json",
+    "ron",
     "yaml",
     "toml",
 

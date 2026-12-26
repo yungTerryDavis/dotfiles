@@ -14,6 +14,7 @@ return {
         'json',
         'yaml',
         'toml',
+        'ron',
 
         'dockerfile',
 
