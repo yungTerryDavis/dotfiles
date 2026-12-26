@@ -4,3 +4,6 @@ arti
 tmux/.config/tmux/plugins
 sesh/.config/sesh/sesh.toml
 zsh/.config/zsh/.zcompdump
+
+systemd/.config/systemd/user/default.target.wants/
+systemd/.config/systemd/user/sockets.target.wants/
